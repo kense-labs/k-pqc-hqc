@@ -1,6 +1,6 @@
 # k-pqc-hqc
 
-K2005 · 纠错码密钥封装 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K2005 · 纠错码密钥封装 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 HQC-128/192/256 纠错码密钥封装：F_2[X]/(X^56-1) 循环二进制多项式环运算、重复码大数译码纠错及 FO 重加密隐式拒绝。
 
@@ -11,7 +11,7 @@ HQC-128/192/256 纠错码密钥封装：F_2[X]/(X^56-1) 循环二进制多项式
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import pqc_hqc;`：
 
 ```sh
-k add kense-labs/k-pqc-hqc --version "^0.1.0"
+k add kense-labs/k-pqc-hqc --version "^0.1.1"
 k lock
 k audit
 ```
