@@ -1,6 +1,6 @@
 package {
     name = "pqc_hqc"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K2005 K 纠错码密钥封装 (数据格式与安全 / 后量子密码)"

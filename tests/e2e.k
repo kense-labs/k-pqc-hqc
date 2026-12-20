@@ -21,5 +21,8 @@ fn main() {
     // 03. Invalid security level rejected
     let bad_l = pqc_hqc::kem_roundtrip(64, 1, 1, 0, 0);
     assert(!bad_l.ok && bad_l.rc == 1);
+    let bad_v = pqc_hqc::kem_roundtrip(128, 11, 0x5A, 1, 2);
+    assert(!bad_v.ok && bad_v.rc == 2 && bad_v.implicit_rejected);
+    assert(pqc_hqc::hqc_diagnostic(99) == "unknown hqc error");
     print("E2E OK");
 }
