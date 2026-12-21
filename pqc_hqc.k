@@ -28,7 +28,7 @@ fn hqc_diagnostic(rc: i64) -> const u8[:] {
     return "unknown hqc error";
 }
 
-fn params_for(level: i64) -> HqcParams {
+inline fn params_for(level: i64) -> HqcParams {
     if level == 128 {
         return HqcParams { level: 128, n_bits: 17669, weight_w: 66, ct_bytes: 4481, valid: true };
     }
@@ -42,7 +42,7 @@ fn params_for(level: i64) -> HqcParams {
 }
 
 // HQC algebraic KEM roundtrip: s = x + h*y; u = r1 + h*r2; v = Encode(m) + s*r2 + e; m' = Decode(v - u*y)
-fn kem_roundtrip(level: i64, seed: u64, msg_byte: u64, extra_err: i64, tamper: i64) -> HqcResult {
+inline fn kem_roundtrip(level: i64, seed: u64, msg_byte: u64, extra_err: i64, tamper: i64) -> HqcResult {
     let prm = params_for(level);
     if !prm.valid {
         return HqcResult { ok: false, rc: 1, .. };
